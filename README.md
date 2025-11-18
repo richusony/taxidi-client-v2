@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🛞 Taxidi – Global Car Rental Platform
 
-## Getting Started
+Taxidi is a fully scalable, high-performance **car rental platform** that enables users to book vehicles across the world and allows hosts to list and manage their vehicles easily. It is designed with modern technologies to ensure speed, security, and a seamless user experience.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### **For Users**
+- 🌍 Global vehicle search and booking  
+- 📍 Map integration for pickup locations  
+- 💳 Secure Stripe payment checkout  
+- ⚡ Core Web Vitals–optimized performance  
+- 🧾 Real-time availability and booking status  
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### **For Hosts**
+- 🚗 Add & manage vehicles  
+- 📊 Booking analytics and dashboard  
+- 🔒 Secure authentication and profile management  
+- 📍 Map-based vehicle location setup  
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### **Platform Features**
+- ⚡ CDN caching for static assets  
+- 🗺️ Leaflet map integration  
+- 🧱 Scalable backend with caching & event streaming  
+- 🛢️ PostgreSQL + Prisma ORM  
+- 📦 Fully containerized with Docker  
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🧩 Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### **Frontend**
+- Next.js  
+- React.js  
+- Tailwind CSS  
+- Framer Motion
+- Redux Toolkit  
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### **Backend**
+- Express.js (Node.js + TypeScript)  
+- Prisma ORM  
+- PostgreSQL  
+- Kafka  
+- Redis  
+- Docker  
 
-## Deploy on Vercel
+### **Other Tools**
+- Stripe Payments  
+- Leaflet Maps  
+- Vercel / Docker Deployments  
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
