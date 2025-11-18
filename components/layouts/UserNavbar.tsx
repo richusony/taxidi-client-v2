@@ -41,15 +41,15 @@ export default function UserNavbar() {
     return (
         <nav className="px-5 md:px-10 lg:px-20 py-5 flex justify-between items-center relative">
             <div>
-                <span className="font-bold text-2xl">TAXIDI</span>
+                <span className="font-bold text-xl md:text-2xl">TAXIDI</span>
             </div>
 
             <div>
                 {/* Larger Screens */}
                 <ul className="hidden md:flex items-center gap-x-10 text-md font-semibold">
                     {
-                        navMenus.map((menu) => (
-                            <li className="hover:underline"><Link href={menu.path}>{menu.displayName}</Link></li>
+                        navMenus.map((menu, index) => (
+                            <li key={index+menu.displayName} className="hover:underline"><Link href={menu.path}>{menu.displayName}</Link></li>
                         ))
                     }
                     <MainMenuButton />
@@ -70,8 +70,8 @@ export default function UserNavbar() {
                                     <div className="mb-5"><GrClose className="float-end text-xl cursor-pointer" onClick={() => setShowNavMenu(false)} /></div>
                                     <ul className="text-md font-semibold">
                                         {
-                                            navMenus.map((menu) => (
-                                                <li className="mb-4 hover:underline"><Link href={menu.path}>{menu.displayName}</Link></li>
+                                            navMenus.map((menu, index) => (
+                                                <li key={index+menu.displayName} className="mb-4 hover:underline"><Link href={menu.path}>{menu.displayName}</Link></li>
                                             ))
                                         }
                                         <MainMenuButton />
