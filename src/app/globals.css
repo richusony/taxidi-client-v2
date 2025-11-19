@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+/* In your CSS file */
+@layer utilities {
+  .datetime-input::-webkit-calendar-picker-indicator {
+    filter: invert(1) brightness(0.8); /* Makes it white or light gray */
+  }
+}   
+
 body {
   background-color: #ffffff;
 }

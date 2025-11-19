@@ -41,7 +41,7 @@ export default function UserNavbar() {
     return (
         <nav className="px-5 md:px-10 lg:px-20 py-5 flex justify-between items-center relative">
             <div>
-                <span className="font-bold text-xl md:text-2xl">TAXIDI</span>
+                <Link href="/" className="font-bold text-xl md:text-2xl">TAXIDI</Link>
             </div>
 
             <div>
@@ -62,7 +62,7 @@ export default function UserNavbar() {
                         {showNavMenu ?
                             (
                                 <motion.div
-                                    className="absolute right-0 top-0 h-screen w-screen px-5 py-6 bg-white"
+                                    className="absolute right-0 top-0 h-screen w-screen px-5 py-6 bg-white z-10"
                                     initial={{ opacity: 0, scale: 0 }}
                                     animate={{ opacity: 1, scale: 1 }}
                                     exit={{ opacity: 0, scale: 0 }}
