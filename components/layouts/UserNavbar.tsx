@@ -39,7 +39,7 @@ export default function UserNavbar() {
         },
     ];
     return (
-        <nav className="px-5 md:px-10 lg:px-20 py-5 flex justify-between items-center relative">
+        <nav className="px-5 md:px-10 lg:px-15 xl:px-20 py-5 flex justify-between items-center relative">
             <div>
                 <Link href="/" className="font-bold text-xl md:text-2xl">TAXIDI</Link>
             </div>
