@@ -2,12 +2,13 @@ import Image from "next/image";
 import { GiSteeringWheel } from "react-icons/gi"; 
 import { BiGasPump, BiUser } from "react-icons/bi";
 import Camry from "@/../public/vehicle-logo/TOYOTA_Camry-Hybrid-2023_main.jpg"
+import NewVehicleBadge from "../shared/NewVehicleBadge";
 
 export default function VehicleCard() {
     return <div className="mx-auto md:mx-0 bg-gray-100 p-5 w-fit rounded-md shadow-md">
         <div className="flex justify-between">
             <h2 className="font-semibold">Toyota Camry</h2>
-            <span className="px-4 py-1 bg-black text-white text-xs rounded-full">New</span>
+            <NewVehicleBadge />
         </div>
         <h5 className="text-gray-500">Sedan</h5>
         <div className="my-2">
