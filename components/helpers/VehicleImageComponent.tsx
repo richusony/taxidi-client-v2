@@ -2,7 +2,7 @@ import Image from "next/image";
 import CarImage from "../../public/vehicle-logo/TOYOTA_Camry-Hybrid-2023_main.jpg"
 
 export default function VehicleImageComponent() {
-    return <div className="mb-5 md:mb-0 md:w-1/2">
+    return <div className="mb-5 md:mb-0 h-fit md:w-1/2">
         <div className="mx-auto mb-2">
             <Image src={CarImage} className="w-full rounded-md" alt="car image" width={300} height={300}/>
         </div>
