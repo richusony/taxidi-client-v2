@@ -26,8 +26,8 @@ export default function UserNavbar() {
             displayName: "Moments"
         },
         {
-            path: "/support",
-            displayName: "Support"
+            path: "/become-host",
+            displayName: "Become a Host"
         },
         {
             path: "/contact-us",
