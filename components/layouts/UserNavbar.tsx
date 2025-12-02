@@ -39,14 +39,14 @@ export default function UserNavbar() {
         },
     ];
     return (
-        <nav className="px-5 md:px-10 lg:px-15 xl:px-20 py-5 flex justify-between items-center relative">
+        <nav className="px-5 lg:px-10 py-5 flex justify-between items-center relative">
             <div>
                 <Link href="/" className="font-bold text-xl md:text-2xl">TAXIDI</Link>
             </div>
 
             <div>
                 {/* Larger Screens */}
-                <ul className="hidden md:flex items-center gap-x-10 text-md font-semibold">
+                <ul className="hidden md:flex items-center gap-x-8 text-md font-semibold">
                     {
                         navMenus.map((menu, index) => (
                             <li key={index+menu.displayName} className="hover:underline"><Link href={menu.path}>{menu.displayName}</Link></li>

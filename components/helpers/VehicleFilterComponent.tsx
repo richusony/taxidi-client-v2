@@ -46,7 +46,7 @@ export function MobileVehicleFilterComponent() {
         <div>
             <select className="border px-1 py-1 rounded">
                 {
-                    vehicleTypes.map((item, index) => <option key={index+item.value} selected={item.default} value={item.value}>{item.displayName}</option>)
+                    vehicleTypes.map((item, index) => <option key={index+item.value} value={item.value}>{item.displayName}</option>)
                 }
             </select>
         </div>
